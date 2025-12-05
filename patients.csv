@@ -1,0 +1,13 @@
+age,gender,blood_pressure,cholesterol,outcome
+45,M,120,180,Good
+52,F,145,200,Bad
+36,M,130,190,Good
+60,F,160,210,Bad
+40,M,125,195,Good
+70,F,170,220,Bad
+55,M,150,205,Bad
+48,F,135,185,Good
+62,M,165,215,Bad
+33,F,118,175,Good
+50,M,142,198,Bad
+46,F,128,182,Good
